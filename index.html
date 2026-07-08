@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Millers Infinity | Luxury Real Estate Advisory & Investment Opportunities</title>
+<meta name="description" content="Millers Infinity — exclusive luxury real estate advisory and investment opportunities across Egypt's most prestigious destinations." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="topbar-brand">Millers Infinity</span>
+    <div class="topbar-right">
+      <span class="topbar-tag" data-en="Bespoke Real Estate Advisory &amp; Elite Investment Portfolios" data-ar="استشارات عقارية حصرية ومحافظ استثمارية نخبوية">Bespoke Real Estate Advisory &amp; Elite Investment Portfolios</span>
+      <button type="button" id="langToggle" class="lang-toggle">العربية</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">Millers<span>Infinity</span></a>
+    <nav class="main-nav">
+      <a href="#why" data-en="Why Us" data-ar="لماذا نحن">Why Us</a>
+      <a href="#opportunities" data-en="Opportunities" data-ar="الفرص">Opportunities</a>
+      <a href="#process" data-en="Process" data-ar="خطوات العمل">Process</a>
+      <a href="#contact" class="nav-cta" data-en="Request Access" data-ar="اطلب الوصول">Request consultation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left reveal">
+      <p class="eyebrow" data-en="About Millers Infinity" data-ar="عن ميلرز إنفينيت">About Millers Infinity</p>
+      <h1 data-en="Where Exceptional Living Meets Strategic Investment" data-ar="حيث تلتقي الحياة الاستثنائية بالاستثمار الاستراتيجي">Where Exceptional Living Meets Strategic Investment</h1>
+      <span class="horizon-line" aria-hidden="true"></span>
+      <p class="hero-desc" data-en="Millers Infinity is a premier real estate advisory firm connecting discerning buyers and institutional investors with high-tier residential, coastal, and commercial portfolios across Egypt's luxury destinations." data-ar="ميلرز إنفينيت شركة استشارات عقارية رائدة تربط المشترين المميزين والمستثمرين المؤسسيين بمحافظ سكنية وساحلية وتجارية راقية في أرقى الوجهات المصرية.">Millers Infinity is a premier real estate advisory firm connecting discerning buyers and institutional investors with high-tier residential, coastal, and commercial portfolios across Egypt's luxury destinations.</p>
+
+      <ul class="badge-list">
+        <li><span class="badge-icon">&#10003;</span> <span data-en="Bespoke Advisory" data-ar="استشارات مخصصة">Bespoke Advisory</span></li>
+        <li><span class="badge-icon">&#10003;</span> <span data-en="Off-Market Access" data-ar="فرص حصرية خارج السوق">Off-Market Access</span></li>
+        <li><span class="badge-icon">&#10003;</span> <span data-en="Seamless Acquisition" data-ar="تملك سلس وميسر">Seamless Acquisition</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-right reveal" id="contact">
+      <div class="lead-card">
+        <h3 data-en="Request Private Portfolio Access" data-ar="اطلب الوصول إلى محفظتنا الخاصة">Request Private Portfolio Access</h3>
+        <p class="lead-desc" data-en="Receive a curated selection of properties tailored precisely to your wealth-building or lifestyle objectives." data-ar="احصل على مجموعة مختارة من العقارات المصممة خصيصًا لتحقيق أهدافك الاستثمارية أو أسلوب حياتك.">Receive a curated selection of properties tailored precisely to your wealth-building or lifestyle objectives.</p>
+        <form class="lead-form" id="leadForm">
+          <div class="field">
+            <label for="fullName" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Your full name" data-ph-en="Your full name" data-ph-ar="اسمك الكامل" required>
+          </div>
+          <div class="field">
+            <label for="mobile" data-en="Mobile Number" data-ar="رقم الهاتف المحمول">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile" placeholder="Mobile number with country code" data-ph-en="Mobile number with country code" data-ph-ar="رقم الهاتف مع رمز الدولة" required>
+          </div>
+
+          <div class="field">
+            <label for="callTime" data-en="Preferred Time To Call You" data-ar="الوقت المفضل للاتصال بك">Preferred Time To Call You</label>
+            <select id="callTime" name="callTime" required>
+              <option value="" disabled selected data-en="Select a time" data-ar="اختر الوقت">Select a time</option>
+              <option data-en="Morning (9AM - 12PM)" data-ar="صباحًا (٩ - ١٢)">Morning (9AM - 12PM)</option>
+              <option data-en="Afternoon (12PM - 4PM)" data-ar="بعد الظهر (١٢ - ٤)">Afternoon (12PM - 4PM)</option>
+              <option data-en="Evening (4PM - 8PM)" data-ar="مساءً (٤ - ٨)">Evening (4PM - 8PM)</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" data-en="Request Exclusive Access" data-ar="اطلب الوصول الحصري">Request Exclusive Access</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,32 C240,80 480,0 720,24 C960,48 1200,88 1440,40 L1440,90 L0,90 Z"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ WHY MILLERS INFINITE ============ -->
+<section class="why" id="why">
+  <div class="section-inner">
+    <p class="eyebrow center reveal" data-en="The Millers Infinity Standard" data-ar="معيار ميلرز إنفينيت">The Millers Infinity Standard</p>
+    <h2 class="section-title center reveal" data-en="The Millers Infinity Advantage" data-ar="مزايا ميلرز إنفينيت">The Millers Infinity Advantage</h2>
+
+    <div class="feature-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="M12 12 3 7m9 5 9-5m-9 5v10"/></svg>
+        </div>
+        <h3 data-en="Curated Portfolios" data-ar="محافظ مختارة بعناية">Curated Portfolios</h3>
+        <p data-en="We skip the noise. You get direct access to highly vetted, premium properties with strong capital growth potential." data-ar="نتخطى الضجيج لنمنحك وصولاً مباشرًا إلى عقارات مميزة تم فحصها بدقة وتتمتع بإمكانات نمو رأسمالي قوية.">We skip the noise. You get direct access to highly vetted, premium properties with strong capital growth potential.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        </div>
+        <h3 data-en="Elite Advisory" data-ar="استشارات النخبة">Elite Advisory</h3>
+        <p data-en="We don't just sell; we strategize. Expect data-driven recommendations tailored entirely to your financial and lifestyle goals." data-ar="نحن لا نبيع فقط؛ نحن نضع الاستراتيجية. توقع توصيات مبنية على البيانات ومصممة بالكامل لتناسب أهدافك المالية وأسلوب حياتك.">We don't just sell; we strategize. Expect data-driven recommendations tailored entirely to your financial and lifestyle goals.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+        </div>
+        <h3 data-en="Unrivaled Market Intelligence" data-ar="معرفة سوقية لا مثيل لها">Unrivaled Market Intelligence</h3>
+        <p data-en="Leverage deep-rooted expertise and insider insights within Egypt's luxury and high-growth real estate sectors." data-ar="استفد من خبرة عميقة ورؤى داخلية في قطاعات العقارات الفاخرة وعالية النمو في مصر.">Leverage deep-rooted expertise and insider insights within Egypt's luxury and high-growth real estate sectors.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.6-9.5-9C.8 8 2 4.5 5.5 3.8 8 3.3 10 4.5 12 7c2-2.5 4-3.7 6.5-3.2C22 4.5 23.2 8 21.5 12 19 16.4 12 21 12 21Z"/></svg>
+        </div>
+        <h3 data-en="White-Glove Client Experience" data-ar="تجربة عملاء استثنائية">White-Glove Client Experience</h3>
+        <p data-en="Enjoy seamless, confidential, and dedicated support from initial inquiry to final asset acquisition." data-ar="استمتع بدعم سلس وسري ومخصص بدءًا من الاستفسار الأول وحتى إتمام امتلاك الأصل.">Enjoy seamless, confidential, and dedicated support from initial inquiry to final asset acquisition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROPERTY CATEGORIES ============ -->
+<section class="categories" id="opportunities">
+  <div class="section-inner">
+    <p class="eyebrow center reveal" data-en="Curated For Discerning Investors" data-ar="مُنتقاة للمستثمرين ذوي الذوق الرفيع">Curated For Discerning Investors</p>
+    <h2 class="section-title center reveal" data-en="Our Specializations" data-ar="مجالات تخصصنا">Our Specializations</h2>
+
+    <div class="category-grid">
+      <article class="category-card reveal">
+        <div class="category-img" style="background-image:url('./images/WhatsApp\ Image\ 2026-07-08\ at\ 11.48.44\ AM.jpeg')"></div>
+        <div class="category-body">
+          <h3 data-en="Waterfront Living" data-ar="الإقامة على الواجهة البحرية">Waterfront Living</h3>
+          <p data-en="Prime, front-row sea views and exclusive coastal estates." data-ar="إطلالات بحرية مباشرة ومساكن ساحلية حصرية من الصف الأول.">Prime, front-row sea views and exclusive coastal estates.</p>
+        </div>
+      </article>
+
+      <article class="category-card reveal">
+        <div class="category-img" style="background-image:url('./images/WhatsApp\ Image\ 2026-07-08\ at\ 12.01.21\ PM.jpeg')"></div>
+        <div class="category-body">
+          <h3 data-en="Luxury Coastal Enclaves" data-ar="المجمعات الساحلية الفاخرة">Luxury Coastal Enclaves</h3>
+          <p data-en="Premium resort-style residences in Egypt's most prestigious holiday destinations." data-ar="مساكن فاخرة على طراز المنتجعات في أرقى الوجهات السياحية في مصر.">Premium resort-style residences in Egypt's most prestigious holiday destinations.</p>
+        </div>
+      </article>
+
+      <article class="category-card reveal">
+        <div class="category-img" style="background-image:url('./images/WhatsApp\ Image\ 2026-07-08\ at\ 11.58.04\ AM.jpeg')"></div>
+        <div class="category-body">
+          <h3 data-en="High-Yield Investments" data-ar="استثمارات عالية العائد">High-Yield Investments</h3>
+          <p data-en="Strategic assets selected strictly for long-term equity growth and rental returns." data-ar="أصول استراتيجية مختارة بدقة لتحقيق نمو رأسمالي وعوائد إيجارية طويلة الأمد.">Strategic assets selected strictly for long-term equity growth and rental returns.</p>
+        </div>
+      </article>
+
+      <article class="category-card reveal">
+        <div class="category-img" style="background-image:url('./images/WhatsApp\ Image\ 2026-07-08\ at\ 12.52.28\ PM.jpeg')"></div>
+        <div class="category-body">
+          <h3 data-en="Immediate-Occupancy Units" data-ar="وحدات جاهزة للاستلام الفوري">Immediate-Occupancy Units</h3>
+          <p data-en="Turnkey luxury properties ready for immediate possession and lifestyle enjoyment." data-ar="عقارات فاخرة جاهزة للتسليم الفوري والاستمتاع بها مباشرة.">Turnkey luxury properties ready for immediate possession and lifestyle enjoyment.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="process" id="process">
+  <div class="section-inner">
+    <p class="eyebrow center reveal" data-en="A Guided Journey" data-ar="رحلة موجهة خطوة بخطوة">A Guided Journey</p>
+    <h2 class="section-title center reveal" data-en="Your Path to Acquisition" data-ar="مسارك نحو التملك">Your Path to Acquisition</h2>
+
+    <div class="timeline">
+      <div class="timeline-track" aria-hidden="true"></div>
+
+      <div class="step reveal">
+        <span class="step-num">01</span>
+        <h4 data-en="Submit a Private Request" data-ar="أرسل طلبك الخاص">Submit a Private Request</h4>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">02</span>
+        <h4 data-en="Connect with an Advisor" data-ar="تواصل مع مستشارك">Connect with an Advisor</h4>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">03</span>
+        <h4 data-en="Review a Bespoke Portfolio" data-ar="راجع محفظة مصممة خصيصًا لك">Review a Bespoke Portfolio</h4>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">04</span>
+        <h4 data-en="Experience a Private Tour" data-ar="استمتع بجولة خاصة">Experience a Private Tour</h4>
+      </div>
+      <div class="step reveal">
+        <span class="step-num">05</span>
+        <h4 data-en="Secure with Absolute Confidence" data-ar="أتمم الصفقة بثقة تامة">Secure with Absolute Confidence</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="section-inner center reveal">
+    <h2 data-en="Secure Your Next Signature Asset" data-ar="امتلك أصلك المميز القادم">Secure Your Next Signature Asset</h2>
+    <p data-en="Whether you are acquiring a legacy vacation home or expanding a high-yield real estate portfolio, our advisors are ready to elevate your journey." data-ar="سواء كنت تبحث عن منزل عطلات يدوم مع الأجيال أو تسعى لتوسيع محفظتك العقارية عالية العائد، مستشارونا جاهزون للارتقاء برحلتك.">Whether you are acquiring a legacy vacation home or expanding a high-yield real estate portfolio, our advisors are ready to elevate your journey.</p>
+    <a href="#contact" class="btn btn-outline" data-en="Connect With An Advisor" data-ar="تواصل مع مستشار">Connect With An Advisor</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">Millers Infinity</div>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/millersinfinityegy?igsh=MXg3c2RrNzh2aGFtOQ==" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="https://www.facebook.com/share/1FVpXtAr4W/" aria-label="Facebook" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h-2a2 2 0 0 0-2 2v10M9 13h6"/><circle cx="12" cy="12" r="10"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/company/millers-infinityco/" aria-label="LinkedIn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M6.94 8.5H3.56V20.5H6.94V8.5Z"/><path d="M5.25 3.5a1.94 1.94 0 1 0 0 3.88 1.94 1.94 0 0 0 0-3.88Z"/><path d="M20.5 20.5h-3.38v-6.14c0-1.46-.03-3.34-2.04-3.34-2.04 0-2.35 1.6-2.35 3.24v6.24H9.35V8.5h3.24v1.64h.05c.45-.86 1.56-1.76 3.21-1.76 3.43 0 4.65 2.26 4.65 5.2v6.92Z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@millers.infinity?_r=1&_t=ZS-97psEkVz1wm" aria-label="TikTok" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 4v10.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c0 2.5 1.8 4.5 4 4.8"/></svg>
+      </a>
+      <a href="mailto:info.infinity@millers-egy.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+    </div>
+    <div class="footer-copy" data-en="© 2026 Millers Infinity. All rights reserved." data-ar="© 2026 ميلرز إنفينيت. جميع الحقوق محفوظة.">&copy; 2026 Millers Infinity. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // ============================================================
+  // Language toggle (EN / AR)
+  // ============================================================
+  const translatableEls = document.querySelectorAll('[data-en]');
+  const placeholderEls = document.querySelectorAll('[data-ph-en]');
+  const langToggleBtn = document.getElementById('langToggle');
+  let currentLang = 'en';
+
+  function applyLanguage(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.body.classList.toggle('lang-ar', lang === 'ar');
+
+    translatableEls.forEach(el => {
+      const text = lang === 'ar' ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+      if (text !== null) el.textContent = text;
+    });
+
+    placeholderEls.forEach(el => {
+      const ph = lang === 'ar' ? el.getAttribute('data-ph-ar') : el.getAttribute('data-ph-en');
+      if (ph !== null) el.setAttribute('placeholder', ph);
+    });
+
+    if (langToggleBtn) {
+      langToggleBtn.textContent = lang === 'ar' ? 'English' : 'العربية';
+    }
+  }
+
+  if (langToggleBtn) {
+    langToggleBtn.addEventListener('click', () => {
+      applyLanguage(currentLang === 'en' ? 'ar' : 'en');
+    });
+  }
+
+  // ============================================================
+  // WhatsApp lead delivery
+  // Replace this with your business WhatsApp number in international
+  // format, digits only, no +, no spaces, no leading 0.
+  // Example: Egyptian mobile 010 1234 5678 -> "201012345678"
+  // ============================================================
+  const WHATSAPP_NUMBER = "201500522039";
+
+  const leadForm = document.getElementById('leadForm');
+  if (leadForm) {
+    leadForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const fullName = document.getElementById('fullName').value.trim();
+      const mobile = document.getElementById('mobile').value.trim();
+      const callTime = document.getElementById('callTime').value;
+
+      if (!fullName || !mobile ||  !callTime) {
+        alert(currentLang === 'ar' ? 'يرجى تعبئة جميع الحقول قبل الإرسال.' : 'Please fill in all fields before submitting.');
+        return;
+      }
+
+      const message =
+        "New lead from Millers Infinity website:%0A" +
+        "Name: " + fullName + "%0A" +
+        "Mobile: " + mobile + "%0A" +
+        "Preferred Call Time: " + callTime;
+
+      const waUrl = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + message;
+
+      window.open(waUrl, '_blank');
+      leadForm.reset();
+    });
+  }
+
+  // Smooth scroll for in-page nav links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Fade-up reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Sticky header shadow on scroll
+  const header = document.querySelector('.site-header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 8) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  });
+</script>
+
+</body>
+</html>
