@@ -215,6 +215,15 @@ button{ font-family:var(--font); cursor:pointer; border:none; }
   .main-nav a:not(.nav-cta){ display:none; }
 }
 
+@media (max-width: 480px){
+  .header-inner{ padding:14px 20px; }
+  .logo{ font-size:17px; }
+  .nav-cta{
+    padding:8px 16px;
+    font-size:13px;
+  }
+}
+
 /* =========================================================
    HERO
    ========================================================= */
