@@ -588,3 +588,6 @@ html[dir="rtl"] input[type="tel"]{
 html[dir="rtl"] .badge-icon{
   margin-inline-start:0;
 }
+html[dir="rtl"] *{
+  letter-spacing:normal !important;
+}
